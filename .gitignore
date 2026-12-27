@@ -1,0 +1,41 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.py[cod]
+env/
+venv/
+.venv/
+.pytest_cache/
+
+# Database and backups
+*.sqlite3
+*.sqlite3-*
+*.db
+*.sql
+*.bak
+*.zip
+*backup*/
+
+# Django
+staticfiles/
+media/
+*.log
+
+# React and Node.js
+node_modules/
+dist/
+build/
+.vercel/
+coverage/
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
