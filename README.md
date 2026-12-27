@@ -81,6 +81,51 @@ integration, and cloud deployment.
 - Profile management
 - Password management
 
+## Project Screenshots
+
+The following screenshots demonstrate Medora's interface
+across local development and live deployment environments.
+
+### Authentication
+
+| Login | Patient Registration |
+|---|---|
+| ![Login](screenshots/login.png) | ![Registration](screenshots/register.png) |
+
+### Admin Portal
+
+| Admin Dashboard | Doctor Management |
+|---|---|
+| ![Admin Dashboard](screenshots/admin-dashboard.png) | ![Doctor Management](screenshots/doctor-management.png) |
+
+#### Receptionist Management
+
+![Receptionist Management](screenshots/receptionist-management.png)
+
+### Doctor Portal
+
+| Doctor Dashboard | Consultations |
+|---|---|
+| ![Doctor Dashboard](screenshots/doctor-dashboard.png) | ![Consultations](screenshots/consultation.png) |
+
+### Patient Portal
+
+| Patient Dashboard | Appointment Booking |
+|---|---|
+| ![Patient Dashboard](screenshots/patient-dashboard.png) | ![Appointment Booking](screenshots/appointment-booking.png) |
+
+| Medical Records | Patient Bills |
+|---|---|
+| ![Medical Records](screenshots/medical-records.png) | ![Patient Bills](screenshots/patient-bills.png) |
+
+### Dark Mode
+
+![Dark Mode](screenshots/dark-mode.png)
+
+### Mobile Responsiveness
+
+![Mobile View](screenshots/mobile-view.png)
+
 ## Technology Stack
 
 | Category | Technologies |
