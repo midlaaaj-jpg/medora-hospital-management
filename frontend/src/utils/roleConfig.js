@@ -76,6 +76,11 @@ export const ROLE_NAV_ITEMS = {
       icon: Users,
     },
     {
+      label: 'Receptionists',
+      to: '/admin/receptionists',
+      icon: UserCheck,
+    },
+    {
       label: 'Departments',
       to: '/admin/departments',
       icon: Building2,

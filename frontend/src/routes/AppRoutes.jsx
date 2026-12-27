@@ -26,6 +26,7 @@ const AdminDashboard = lazy(() => import('../pages/admin/AdminDashboard'));
 const DepartmentsPage = lazy(() => import('../pages/admin/DepartmentsPage'));
 const DoctorsPage = lazy(() => import('../pages/admin/DoctorsPage'));
 const PatientsPage = lazy(() => import('../pages/admin/PatientsPage'));
+const ReceptionistsPage = lazy(() => import('../pages/admin/ReceptionistsPage'));
 const DoctorDashboard = lazy(() => import('../pages/doctor/DoctorDashboard'));
 const DoctorAppointmentsPage = lazy(() => import('../pages/doctor/DoctorAppointmentsPage'));
 const DoctorPatientDetailsPage = lazy(() => import('../pages/doctor/DoctorPatientDetailsPage'));
@@ -100,6 +101,11 @@ export default function AppRoutes() {
             <Route
               path="patients"
               element={<PatientsPage />}
+            />
+
+            <Route
+              path="receptionists"
+              element={<ReceptionistsPage />}
             />
 
             <Route
