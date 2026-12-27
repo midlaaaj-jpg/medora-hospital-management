@@ -549,16 +549,9 @@ using the application in an actual healthcare environment.
 
 ## Developer
 
-**Muhammed Midlaj N**
+Developed by **[Muhammed Midlaj N](https://github.com/midlaaaj-jpg)**
 
-Aspiring Full Stack Developer
-
-BCom Computer Application
-
-Developed as a full-stack development final project.
-
-- GitHub: https://github.com/midlaaaj-jpg
-- Live Project: https://medora-murex-two.vercel.app
+[GitHub](https://github.com/midlaaaj-jpg) · [Live Demo](https://medora-murex-two.vercel.app)
 
 ---
 
